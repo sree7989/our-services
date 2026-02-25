@@ -7,7 +7,9 @@
   body {
     font-family: "Times New Roman", Times, serif !important;
   }
-}@keyframes marquee {
+}
+
+@keyframes marquee {
   0% {
     transform: translateX(0%);
   }
@@ -20,3 +22,16 @@
   animation: marquee 20s linear infinite;
 }
 
+/* Added Spin Animation */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 25s linear infinite;
+}

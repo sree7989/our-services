@@ -74,12 +74,11 @@ export default function ThankYouPage() {
             {/* Action Buttons */}
             <div className="mt-6 flex flex-wrap justify-center gap-4">
               <Link 
-                href="/germany-opportunity-card-2026" 
-                className="flex items-center gap-2 rounded-full border-2 border-blue-400 px-8 py-3 font-bold text-blue-500 hover:bg-blue-400 hover:text-white transition-all active:scale-95"
-              >
-                <FaArrowLeft size={14} /> Back to Home
-              </Link>
-              
+  href="/"
+  className="flex items-center gap-2 rounded-full border-2 border-blue-400 px-8 py-3 font-bold text-blue-500 hover:bg-blue-400 hover:text-white transition-all active:scale-95"
+>
+  <FaArrowLeft size={14} /> Back to Home
+</Link>
               <a 
                 href="https://wa.me/919160449000" 
                 className="flex items-center gap-2 rounded-full bg-green-500 px-8 py-3 font-bold text-white shadow-lg hover:bg-green-600 transition-all active:scale-95"
