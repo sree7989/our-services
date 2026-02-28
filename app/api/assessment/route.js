@@ -12,12 +12,12 @@ export async function POST(request) {
     const experience = formData.get("experience");
     const education = formData.get("education");
     const country = formData.get("country");
-    const service = formData.get("service"); // 🔥 new
+    const service = formData.get("service");
     const resumeFile = formData.get("resume");
 
     const referer = request.headers.get("referer") || "Direct Visit";
 
-    // Prepare resume attachment
+    // ✅ Prepare resume attachment
     let resumeAttachment = null;
     if (resumeFile && typeof resumeFile !== "string") {
       const buffer = Buffer.from(await resumeFile.arrayBuffer());
@@ -27,17 +27,20 @@ export async function POST(request) {
       };
     }
 
+    // ✅ Correct transporter configuration (Using HOST + PORT)
     const transporter = nodemailer.createTransport({
-      service: "gmail",
+      host: process.env.EMAIL_HOST,
+      port: Number(process.env.EMAIL_PORT),
+      secure: false, // 587 = TLS (false)
       auth: {
         user: process.env.EMAIL_USER,
         pass: process.env.EMAIL_PASS,
       },
     });
 
-    // 🔥 ADMIN MAIL
+    // ✅ ADMIN EMAIL
     await transporter.sendMail({
-      from: process.env.EMAIL_USER,
+      from: process.env.EMAIL_FROM, // 🔥 use EMAIL_FROM
       to: process.env.EMAIL_USER,
       subject: `🚀 NEW ${service?.toUpperCase()} Lead - ${name}`,
       html: `
@@ -57,9 +60,9 @@ export async function POST(request) {
       ...(resumeAttachment && { attachments: [resumeAttachment] }),
     });
 
-    // 🔥 AUTO REPLY TO USER
+    // ✅ AUTO REPLY TO USER
     await transporter.sendMail({
-      from: process.env.EMAIL_USER,
+      from: process.env.EMAIL_FROM,
       to: email,
       subject: `✅ Thank You ${name} - ${service} Application Received`,
       html: `

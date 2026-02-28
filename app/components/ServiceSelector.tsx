@@ -24,7 +24,6 @@ export default function ServiceSelector({ onSelect }: Props) {
       </div>
 
       <div className="grid md:grid-cols-3 gap-12 items-start max-w-6xl mx-auto relative z-10">
-
         {/* Study */}
         <div className="bg-white p-10 rounded-2xl shadow-md hover:shadow-2xl hover:-translate-y-3 hover:scale-[1.02] transition duration-300 border-t-4 border-[#0B3C5D]">
           <h3 className="text-2xl font-bold text-[#0B3C5D] mb-6">Study Abroad</h3>
@@ -46,7 +45,7 @@ export default function ServiceSelector({ onSelect }: Props) {
             Immigration / PR
           </h3>
           <p className="text-gray-600 mb-10 leading-relaxed">
-            Profile evaluation, skilled migration programs,
+            Profile evaluation, skilled migration programs,   
             and structured permanent residency processing.
           </p>
           <button
