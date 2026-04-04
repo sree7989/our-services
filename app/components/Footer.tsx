@@ -4,7 +4,7 @@ import { FaWhatsapp } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#08111f] text-white pt-16 pb-10 mt-16">
+    <footer className="bg-[#08111f] text-white pt-16 pb-10 mt-10">
       {/* Top: locations + maps */}
       <div className="container mx-auto px-6 md:px-12">
         <div className="flex flex-col md:flex-row gap-12 md:gap-8">

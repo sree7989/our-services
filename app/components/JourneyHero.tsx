@@ -87,7 +87,7 @@ export default function JourneyHero() {
   };
 
   return (
-    <section className="bg-white py-16 px-6 relative overflow-hidden">
+    <section className="bg-white pt-11 pb-7 px-6 relative overflow-hidden">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
 
         {/* LEFT SIDE */}
@@ -240,8 +240,7 @@ export default function JourneyHero() {
       {/* STATS */}
       <div
         ref={statsRef}
-        className="max-w-6xl mx-auto mt-20 grid grid-cols-2 md:grid-cols-4 gap-8 text-center"
-      >
+className="max-w-6xl mx-auto mt-10 grid grid-cols-2 md:grid-cols-4 gap-8 text-center"      >
         <div className="p-6 bg-white shadow-md rounded-2xl">
           <h3 className="text-4xl font-bold text-[#0B3C5D]">
             {startCount && <CountUp end={8000} duration={2} />}+

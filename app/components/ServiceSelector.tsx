@@ -4,7 +4,7 @@ interface Props {
 
 export default function ServiceSelector({ onSelect }: Props) {
   return (
-    <section id="services" className="relative pt-10 pb-2 bg-gray-50 px-6 overflow-hidden">
+    <section id="services" className="relative pt-6 pb-2 bg-gray-50 px-6 overflow-hidden">
 
       {/* Background World Map */}
       <div className="absolute right-0 bottom-0 opacity-5 pointer-events-none">
@@ -19,12 +19,11 @@ export default function ServiceSelector({ onSelect }: Props) {
         Choose Your <span className="text-orange-500">Service</span>
       </h2>
 
-      <div className="flex justify-center mb-20">
+      <div className="flex justify-center mb-10">
         <div className="w-24 h-1 bg-gradient-to-r from-[#0B3C5D] to-orange-500 rounded-full"></div>
       </div>
 
-      <div className="grid md:grid-cols-3 gap-12 items-start max-w-6xl mx-auto relative z-10">
-        {/* Study */}
+<div className="grid md:grid-cols-3 gap-y-6 gap-x-12 items-start max-w-6xl mx-auto relative z-10">        {/* Study */}
         <div className="bg-white p-10 rounded-2xl shadow-md hover:shadow-2xl hover:-translate-y-3 hover:scale-[1.02] transition duration-300 border-t-4 border-[#0B3C5D]">
           <h3 className="text-2xl font-bold text-[#0B3C5D] mb-6">Study Abroad</h3>
           <p className="text-gray-600 mb-10 leading-relaxed">
@@ -41,7 +40,7 @@ export default function ServiceSelector({ onSelect }: Props) {
 
         {/* Immigration */}
         <div className="bg-white p-10 rounded-2xl shadow-md hover:shadow-2xl hover:-translate-y-3 hover:scale-[1.02] transition duration-300 border-t-4 border-orange-500">
-          <h3 className="text-2xl font-bold text-[#0B3C5D] mb-6">
+          <h3 className="text-2xl font-bold text-[#0B3C5D] mb-1">
             Immigration / PR
           </h3>
           <p className="text-gray-600 mb-10 leading-relaxed">
@@ -142,36 +141,36 @@ export default function ServiceSelector({ onSelect }: Props) {
         </div>
 
         {/* 🔥 UPDATED BUTTON ONLY */}
-        <div className="md:col-span-2 flex flex-col items-center justify-center -mt-4">
-          <img
-            src="/travel-illustration.png"
-            alt="Travel Illustration"
-            className="h-[290px] md:h-[310px] w-auto object-contain -mt-2"
-          />
+<div className="md:col-span-2 flex flex-col items-center justify-center -mt-4 md:-mb-20">
+  <img
+    src="/travel-illustration.png"
+    alt="Travel Illustration"
+    className="h-[290px] md:h-[310px] w-auto object-contain -mt-2"
+  />
 
-          <button
-            onClick={() => {
-              document.getElementById("hero-form")?.scrollIntoView({
-                behavior: "smooth",
-                block: "center"
-              });
-            }}
-            className="
-              -mt-6
-              px-8 py-3
-              rounded-full
-              text-white
-              font-semibold
-              bg-gradient-to-r from-sky-400 to-orange-500
-              transition-all duration-500 ease-in-out
-              hover:from-orange-500 hover:to-sky-400
-              hover:scale-105
-              shadow-lg hover:shadow-xl
-            "
-          >
-            Explore The World
-          </button>
-        </div>
+  <button
+    onClick={() => {
+      document.getElementById("hero-form")?.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+    }}
+    className="
+      mt-4 md:-mt-6
+      px-8 py-3
+      rounded-full
+      text-white
+      font-semibold
+      bg-gradient-to-r from-sky-400 to-orange-500
+      transition-all duration-500 ease-in-out
+      hover:from-orange-500 hover:to-sky-400
+      hover:scale-105
+      shadow-lg hover:shadow-xl
+    "
+  >
+    Explore The World
+  </button>
+</div>
 
       </div>
 

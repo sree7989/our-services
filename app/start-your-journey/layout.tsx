@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-
 export const metadata: Metadata = {
-  title: "Germany Opportunity Card 2026 | Apply Now for Work & Settle in Germany",
-  description: "Apply for the Germany Opportunity Card and move to Germany in 2026. Check eligibility, points system, job search rules, salary options & the full process. Fast support, expert guidance & 100% professional service.",
-  keywords: "germany opportunity card 2026,germany chancenkarte,germany job seeker visa,opportunity card Germany,germany work visa without job offer,germany job seeker visa apply online,germany job seeker visa 2026,job search visa Germany,job seeker visa germany requirements,apply for job seeker visa Germany,germany job seeker visa official website,job seeker Germany,chancenkarte Deutschland,opportunity card germany apply online,job seeker visa germany from india,www germany job seeker visa com,apply for germany job seeker visa,chancenkarte Germany,germany seeker visa,job seeker visa germany from uae,make it in germany job seeker visa,germany job seeker visa 2026,jobseeker in Germany,apply job seeker visa germany,germany opportunity card application,apply germany job seeker visa,job seeker visa germany 2026",
+  title: "Study Abroad, PR & Visa Services 2026 | WhatsApp VJC Overseas Now",
+  description: "Looking to study abroad or settle overseas? Get expert help for Immigration/PR, Resume Marketing, Tourist & Job Seeker Visas, and Air Tickets. Fast processing, high success rate & free consultation on WhatsApp.",
+  keywords: "study abroad consultants 2026,immigration consultants india,PR visa services,canada PR apply,australia visa consultants,germany opportunity card,job seeker visa germany,job seeker visa apply online,resume marketing services abroad,tourist visa consultants,visit visa services,air ticket booking international,overseas consultancy near me,whatsapp visa consultation,study abroad india consultants,best immigration consultants 2026,work visa without job offer germany,job search visa europe,VJC Overseas visa services"
 };
 
 export default function RootLayout({

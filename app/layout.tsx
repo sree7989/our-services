@@ -5,12 +5,28 @@ import Footer from "./components/Footer";
 
 export const metadata: Metadata = {
   title: {
-    default: "VJC Overseas | Germany Opportunity Card & Immigration Experts",
+    default: "Study Abroad, PR & Visa Services | VJC Overseas Experts",
     template: "%s | VJC Overseas"
   },
-  description: "Best Visa Immigration Consultants for Germany Opportunity Card, Canada PR, Australia Visas & More. Free Eligibility Check.",
+  description: "Get expert help for Study Abroad, PR & Immigration, Resume Marketing, Tourist & Job Seeker Visas, and Air Tickets. Chat with VJC Overseas on WhatsApp for a free eligibility check today.",
+  keywords: [
+    "study abroad consultants",
+    "immigration consultants",
+    "PR visa services",
+    "resume marketing services",
+    "tourist visa consultants",
+    "job seeker visa",
+    "air ticket booking",
+    "overseas consultancy India",
+    "visa services near me",
+    "WhatsApp visa consultation",
+    "Germany opportunity card",
+    "Canada PR",
+    "Australia visa",
+    "VJC Overseas"
+  ],
   icons: {
-    icon: "/favicon.ico", // Make sure you have a favicon in /public
+    icon: "/favicon.ico",
   }
 };
 
